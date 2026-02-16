@@ -1,0 +1,61 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ background: linear-gradient(135deg, #74ebd5, #acb6e5);
+  color: #333;
+  margin: 0;
+  padding: 20px;
+}
+
+.education-section {
+  max-width: 800px;
+  margin: auto;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #74ebd5, #acb6e5);
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+
+.education-section h2 {
+  text-align: center;
+  font-size: 32px;
+  color: #2c3e50;
+  margin-bottom: 40px;
+  border-bottom: 3px solid #3498db;
+  display: inline-block;
+  padding-bottom: 8px;
+}
+
+.education-card {
+  background-color: #eaf4fc;
+  padding: 20px;
+  margin-bottom: 25px;
+  border-left: 6px solid #3498db;
+  border-radius: 8px;
+  transition: transform 0.2s ease;
+}
+
+.education-card:hover {
+  transform: translateY(-5px);
+}
+
+.education-card h3 {
+  margin: 0;
+  color: #2c3e50;
+}
+
+.institute {
+  font-weight: bold;
+  color: #2e86de;
+  margin-top: 8px;
+}
+
+.duration {
+  color: #777;
+  font-size: 14px;
+  margin: 5px 0 10px;
+}
+
+.details {
+  color: #444;
+  line-height: 1.6;
+}
